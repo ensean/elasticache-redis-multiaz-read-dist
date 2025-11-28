@@ -62,3 +62,7 @@ mvn exec:java
 - Concurrent threads: 10
 
 Modify these constants in `RedisBenchmark.java` as needed.
+
+
+## screenshots
+![](images/image.png)
